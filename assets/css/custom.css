@@ -1,0 +1,68 @@
+/* SkinMatch - Custom Styles */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Flash message auto-hide */
+#flash-success,
+#flash-error {
+    animation: fadeOut 5s ease-in-out forwards;
+}
+
+@keyframes fadeOut {
+    0%, 80% { opacity: 1; }
+    100% { opacity: 0; pointer-events: none; }
+}
+
+/* Table styling */
+.table-container {
+    overflow-x: auto;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c4b5fd;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8b5cf6;
+}
+
+/* AHP Matrix input styling */
+.ahp-input {
+    width: 70px;
+    text-align: center;
+}
+
+.ahp-cell-diagonal {
+    background-color: #f3e8ff;
+}
+
+/* Ranking card styles */
+.rank-card-1 {
+    border-color: #fbbf24;
+    background: linear-gradient(135deg, #fffbeb, #fef3c7);
+}
+
+.rank-card-2 {
+    border-color: #60a5fa;
+    background: linear-gradient(135deg, #eff6ff, #dbeafe);
+}
+
+.rank-card-3 {
+    border-color: #9ca3af;
+    background: linear-gradient(135deg, #f9fafb, #f3f4f6);
+}
